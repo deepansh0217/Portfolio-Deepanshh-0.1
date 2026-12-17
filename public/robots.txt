@@ -1,0 +1,4 @@
+User-agent: *
+Allow: User-agent: *
+Disallow: /admin/ /private/
+Sitemap: https://portfolio-deepanshh-0-1.vercel.app/sitemap.xml
