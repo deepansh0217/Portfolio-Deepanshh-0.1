@@ -66,7 +66,7 @@ const Page6 = () => {
 
                     <input type="email" placeholder='Email' />
                     <br />
-                    <textarea name="" id="" cols={55} rows={8} placeholder=' Write a message'> </textarea>
+                    <textarea name="" id="" cols={55} rows={8} placeholder=' Write a message' style ={{resize: "none" }} >  </textarea>
 
                     <button
                         style={{
