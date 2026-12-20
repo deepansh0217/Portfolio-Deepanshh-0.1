@@ -29,11 +29,11 @@ const Page5 = () => {
 
             <div className="Page5rr">
                 <Page5card  lan ="React"img="https://www.svgrepo.com/show/354259/react.svg" />
-                <Page5card  lan ="LANGCHAIN" img ="https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9936e596131f0a19b2c18d_Clip%20path%20group.svg"/>
-                <Page5card lan ="CSS"  img="https://www.svgrepo.com/show/349330/css3.svg"/>
+                <Page5card  lan ="LANGCHAIN" img ="https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9936e4be6bccec50acdf36_Clip%20path%20group-1.svg"/>
+                <Page5card lan ="LANGGRAPH"  img="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/langgraph.webp"/>
                 <Page5card  lan ="JavaScript" img ="https://www.svgrepo.com/show/452045/js.svg"/>
                 <Page5card  lan ="Three.js" img ="https://imgs.search.brave.com/uZwUqnF658NRZk5twACGbY8yWqE3CAVQ1t_a29x0GvA/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9jYW5h/ZGExLmRpc2NvdXJz/ZS1jZG4uY29tL2Zs/ZXgwMzUvdXBsb2Fk/cy90aHJlZWpzL29w/dGltaXplZC8yWC9l/L2U0Zjg2ZDIyMDBk/MmQzNWMzMGY3YjE0/OTRlOTZiOTU5NWVi/YzI3NTFfMl80OTZ4/NTAwLnBuZw" />
-                 <Page5card  lan ="GSAP" img ="https://images.seeklogo.com/logo-png/44/2/greensock-gsap-icon-logo-png_seeklogo-448110.png"/>
+                 <Page5card  lan ="RAG" img ="https://cdn.iconscout.com/icon/premium/png-512-thumb/ai-fine-tuning-icon-svg-download-png-9339120.png?f=webp&w=512"/>
                 <Page5card  lan ="Node.js" img ="https://www.svgrepo.com/show/376337/node-js.svg"/>
                 <Page5card  lan ="Express.js" img="https://imgs.search.brave.com/kGJg762SMLApMqupEqaysEw4dOAmY41K2a-C8Xo4DYg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL2V4cHJl/c3MtanMxNzIwODk1/NDkzLmxvZ293aWsu/Y29tLndlYnA"/>
 
