@@ -30,7 +30,7 @@ const Page5 = () => {
             <div className="Page5rr">
                 <Page5card  lan ="React"img="https://www.svgrepo.com/show/354259/react.svg" />
                 <Page5card  lan ="LANGCHAIN" img ="https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9936e4be6bccec50acdf36_Clip%20path%20group-1.svg"/>
-                <Page5card lan ="LANGGRAPH"  img="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/langgraph.webp"/>
+                <Page5card lan ="LANGRAPH"  img="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/langgraph.webp"/>
                 <Page5card  lan ="JavaScript" img ="https://www.svgrepo.com/show/452045/js.svg"/>
                 <Page5card  lan ="Three.js" img ="https://imgs.search.brave.com/uZwUqnF658NRZk5twACGbY8yWqE3CAVQ1t_a29x0GvA/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9jYW5h/ZGExLmRpc2NvdXJz/ZS1jZG4uY29tL2Zs/ZXgwMzUvdXBsb2Fk/cy90aHJlZWpzL29w/dGltaXplZC8yWC9l/L2U0Zjg2ZDIyMDBk/MmQzNWMzMGY3YjE0/OTRlOTZiOTU5NWVi/YzI3NTFfMl80OTZ4/NTAwLnBuZw" />
                  <Page5card  lan ="RAG" img ="https://cdn.iconscout.com/icon/premium/png-512-thumb/ai-fine-tuning-icon-svg-download-png-9339120.png?f=webp&w=512"/>
