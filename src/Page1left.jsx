@@ -10,7 +10,7 @@ const Page1left = () => {
             <br />    
             <motion.h1 initial={{ opacity: 0, x: -400 }} animate={{ opacity: 0.8, x: 0 }} transition={{ duration: 1., delay: 1.5, type: "spring", stiffness: 200, ease: "easeOut" }} id="deepansh" >DEEPANSH</motion.h1>
 
-            <h2>Al Engineer, Full Stack Developer  <br /> UI/UX Designer</h2>
+            <h2>Al Engineer, Mern Stack Developer  <br /> UI/UX Designer</h2>
             <p style={{ "opacity": "0.7", "color": "white", "marginTop": "15px" }}   >Building intelligent products, digital experiences <br /> and scalable solutions with clean code  <br />and modern design</p>
 
             <div style={{ "marginTop": "40px", "gap": "20px", "display": "flex" }}>
