@@ -22,7 +22,7 @@ const Page3 = () => {
       >DO</motion.span></motion.h1>
 
       <p style={{ "marginTop": "20px", "fontSize": "19px", "lineHeight": "1.4", "opacity": "0.7" }}>I specialize in MERN Stack development and AI integration, building scalable web <br/>
-        applications.using React and the latest web technologies. I focus on designing  lean,  user  <br />
+        applications.using React and the latest web technologies. I focus on designing  lean  <br />  user 
         -friendly interfaces that provide a seamless user experience  across all  <br />devices. My goal is to build fast-loading, performance-optimized <br /> websites with a strong emphasis on responsiveness, usability,<br />  and modern Ul design for mobile, tablet, and desktop users.</p>
 
       <div className="Page3rightcontainer">
