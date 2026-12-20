@@ -3,7 +3,7 @@ import "./index.css"
 const Page1nav = () => {
   return (
     <div className='Page1nav'>
-      <h1><span style={{"color":"#2d5682"}}>D</span><span style={{"color":"white"}}>P</span></h1>
+      <h1><span style={{"color":"#337643"}}>D</span><span style={{"color":"white"}}>P</span></h1>
 
         <div className='items'>
         <a href="#home">Home</a>
