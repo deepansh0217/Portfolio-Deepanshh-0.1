@@ -36,10 +36,10 @@ const Page4 = () => {
         p="Road Save is a road issue reporting platform where users can upload photos of damaged roads, add descriptions, provide location details, and submit complaints. The system helps track and manage road maintenance issues efficiently."
         />
 
-        <Page4card img="https://www.svgrepo.com/show/12226/employment-promotion.svg"
-        h2="SOCIAL-AGENCY"
-        link="https://react-vite-project-1st.vercel.app/"
-        p="Social Agency is a modern digital marketing and social media management platform designed to help businesses grow their online presence. The website showcases services such as social media marketing, content creation, brand strategy."/>
+        <Page4card img="https://www.svgrepo.com/show/493523/teacher-male.svg"
+        h2="AI-TEACHER"
+        link="https://ai-english-teacher-ze1x.onrender.com/"
+        p=" AI English Teacher, an AI-powered learning assistant designed to help learners improve their English skills step by step — from absolute beginner to advanced level."/>
 
 
       </div>
